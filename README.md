@@ -32,7 +32,7 @@ zola build        # outputs the site to public/
 
 ```sh
 npx wrangler login      # first time only
-bash deploy.sh          # builds and uploads to the ryancroote-com project
+bash deploy.sh          # builds and uploads to the ryancrootecom Worker
 ```
 
 ### Custom domain

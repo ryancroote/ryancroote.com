@@ -1,5 +1,5 @@
 # Cloudflare Worker that serves the built site as static assets (no Worker code).
-name = "ryancroote-com"
+name = "ryancrootecom"
 compatibility_date = "2026-11-30"
 
 # Runs before `wrangler deploy` and `wrangler dev`.
