@@ -5,7 +5,7 @@
 set -euo pipefail
 cd "$(dirname "$0")"
 
-ZOLA_VERSION="${ZOLA_VERSION:-0.22.1}"
+ZOLA_VERSION="${ZOLA_VERSION:-0.23.6}"
 
 if command -v zola >/dev/null 2>&1; then
   ZOLA=zola

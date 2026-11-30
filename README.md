@@ -24,7 +24,7 @@ zola build        # outputs the site to public/
    | Production branch | `main` |
    | Build command | `bash build.sh` |
    | Build output directory | `public` |
-   | Environment variable | `ZOLA_VERSION` = `0.22.1` |
+   | Environment variable | `ZOLA_VERSION` = `0.23.6` |
 
 4. Save and deploy. Every push to `main` goes live; other branches get a preview URL.
 
