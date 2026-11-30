@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="{{ lang }}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{% block title %}{{ config.title }}{% endblock title %}</title>
+  <meta name="description" content="{% block description %}{{ config.description }}{% endblock description %}">
+  <meta name="color-scheme" content="dark">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&family=JetBrains+Mono:wght@500&family=Source+Serif+4:opsz,wght@8..60,400&display=swap">
+  <link rel="stylesheet" href="{{ get_url(path='style.css', cachebust=true) | safe }}">
+</head>
+<body>
+  <div class="wrap">
+    <header class="site-header">
+      <a class="site-name" href="{{ get_url(path='@/_index.md') | safe }}">{{ config.title }}</a>
+      <nav aria-label="Main">
+        <a href="{{ get_url(path='@/projects/_index.md') | safe }}">Projects</a>
+        <a href="{{ get_url(path='@/_index.md') | safe }}#about">About</a>
+      </nav>
+    </header>
+
+    <main>
+      {% block content %}{% endblock content %}
+    </main>
+
+    <footer class="site-footer">
+      <span class="social">
+        <a href="{{ config.extra.github | safe }}">GitHub</a>
+        <span aria-hidden="true">·</span>
+        <a href="{{ config.extra.linkedin | safe }}">LinkedIn</a>
+        <span aria-hidden="true">·</span>
+        <a href="mailto:{{ config.extra.email }}">Email</a>
+      </span>
+      <span class="location">{{ config.extra.location }}</span>
+    </footer>
+  </div>
+</body>
+</html>

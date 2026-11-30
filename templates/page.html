@@ -1,0 +1,46 @@
+{% extends "base.html" %}
+
+{% block title %}{{ page.title }} — {{ config.title }}{% endblock title %}
+{% block description %}{{ page.description | default(value=config.description) }}{% endblock description %}
+
+{% block content %}
+<article>
+  <header class="page-head">
+    <a class="back" href="{{ get_url(path='@/projects/_index.md') | safe }}">← All projects</a>
+    <h1 class="page-title">{{ page.title }}</h1>
+    {% if page.extra.summary %}<p class="lede">{{ page.extra.summary }}</p>{% endif %}
+
+    <dl class="meta">
+      {% if page.extra.role %}<div><dt>Role</dt><dd>{{ page.extra.role }}</dd></div>{% endif %}
+      {% if page.extra.built_with %}<div><dt>Built with</dt><dd>{{ page.extra.built_with }}</dd></div>{% endif %}
+      {% if page.extra.links %}
+        {% for link in page.extra.links %}
+        <div><dt>Link</dt><dd><a href="{{ link.url | safe }}">{{ link.label }}</a></dd></div>
+        {% endfor %}
+      {% endif %}
+    </dl>
+  </header>
+
+  {% if page.extra.stat %}
+  <div class="stat">
+    <span class="stat-value">{{ page.extra.stat }}</span>
+    {% if page.extra.stat_label %}<span class="stat-label">{{ page.extra.stat_label }}</span>{% endif %}
+  </div>
+  {% endif %}
+
+  <div class="prose project-body">
+    {{ page.content | safe }}
+  </div>
+</article>
+
+<nav class="pager" aria-label="More projects">
+  {% if page.lower %}
+    <a href="{{ page.lower.permalink | safe }}">← {{ page.lower.title }}</a>
+  {% else %}
+    <a href="{{ get_url(path='@/projects/_index.md') | safe }}">← All projects</a>
+  {% endif %}
+  {% if page.higher %}
+    <a class="next" href="{{ page.higher.permalink | safe }}"><span class="muted">Next</span> <span class="next-title">{{ page.higher.title }} →</span></a>
+  {% endif %}
+</nav>
+{% endblock content %}

@@ -1,0 +1,13 @@
+{% component project_list(pages) %}
+<ul class="projects">
+  {% for p in pages %}
+  <li>
+    <a class="project-row" href="{{ p.permalink | safe }}">
+      <span class="project-title">{{ p.title }}</span>
+      <span class="project-desc">{{ p.description }}</span>
+      <span class="project-arrow" aria-hidden="true">→</span>
+    </a>
+  </li>
+  {% endfor %}
+</ul>
+{% endcomponent project_list %}

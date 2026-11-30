@@ -1,0 +1,10 @@
+{% extends "base.html" %}
+
+{% block title %}Not found — {{ config.title }}{% endblock title %}
+
+{% block content %}
+<section class="hero">
+  <h1>Nothing here.</h1>
+  <p class="lede">That page doesn’t exist. <a href="{{ get_url(path='@/_index.md') | safe }}">Head home</a> or check out my <a href="{{ get_url(path='@/projects/_index.md') | safe }}">projects</a>.</p>
+</section>
+{% endblock content %}
