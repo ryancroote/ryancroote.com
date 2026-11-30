@@ -1,4 +1,11 @@
-# Cloudflare Pages project settings, used by `npx wrangler pages deploy`.
+# Cloudflare Worker that serves the built site as static assets (no Worker code).
 name = "ryancroote-com"
-pages_build_output_dir = "./public"
 compatibility_date = "2026-11-30"
+
+# Runs before `wrangler deploy` and `wrangler dev`.
+[build]
+command = "bash ./build.sh"
+
+[assets]
+directory = "./public"
+not_found_handling = "404-page"
