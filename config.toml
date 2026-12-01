@@ -13,7 +13,6 @@ smart_punctuation = true
 external_links_target_blank = false
 
 [extra]
-email = "ryan@ryancroote.com"
 github = "https://github.com/ryancroote"
 linkedin = "https://linkedin.com/in/ryancroote"
 location = "Grand Rapids, MI"

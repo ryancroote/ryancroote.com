@@ -10,4 +10,4 @@ I’ve been building software for over 18 years — from e-commerce and warehous
 
 Most recently I was a Staff Software Engineer at Caffeine. Before that I spent five years at DFINITY, where I co-authored [a paper on Bitcoin smart contracts](https://arxiv.org/abs/2506.21327) (IEEE ICDCS 2025).
 
-Want the full story? Here’s [my résumé](/resume.pdf), or just [say hello](mailto:ryan@ryancroote.com).
+Want to get in touch? Find me on [LinkedIn](https://linkedin.com/in/ryancroote) or [GitHub](https://github.com/ryancroote).

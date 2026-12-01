@@ -47,10 +47,9 @@ Security headers and caching live in `static/_headers`.
 |---|---|
 | Greeting, intro, About text | `content/_index.md` |
 | Projects (one file each, ordered by `weight`) | `content/projects/*.md` |
-| Email, GitHub, LinkedIn, location | `config.toml` → `[extra]` |
+| GitHub, LinkedIn, location | `config.toml` → `[extra]` |
 | Colors, type, spacing | `static/style.css` (variables at the top) |
 | Page layouts | `templates/` |
-| Résumé | `static/resume.pdf` |
 
 ## Adding a project
 
